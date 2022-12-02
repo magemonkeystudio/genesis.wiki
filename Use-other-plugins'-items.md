@@ -17,3 +17,4 @@ Supported plugins:
 - ItemsAdder(itemsadder)
 - MythicMobs(mythicmobs)
 - MagicCosmetics(magiccosmetics)
+- ProRPGItems(prorpgitems)
