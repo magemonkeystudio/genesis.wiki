@@ -61,7 +61,27 @@ lore:
 ```yaml
 lore: '&7First line#&fSecond line#&eThird line'
 ```
-
 ---
+```yaml
+- 'name:Name of item'
+- 'lore1:Line 1'
+- 'lore2:Line 2'
+- 'lore4:Line 4'
+- 'lore5:Line 5'
+
+A) (traditional)
+item:
+- 'name:Name of item'
+- 'lore:Line 1#Line 2##Line 4#Line 5'
+
+B) (other)
+item:
+- 'name:Name of item'
+- 'lore:Line 1'
+- 'lore:Line 2'
+- 'lore:'
+- 'lore:Line 4'
+- 'lore:Line 5'
+```
 
 
