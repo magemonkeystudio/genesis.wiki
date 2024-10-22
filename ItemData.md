@@ -10,12 +10,12 @@
 
 **There are many different kinds of attributes you can use:**
 
-**`type:<type>`**  
+`type:<type>`  
 This defines the material of the item. .You can for example use 'type:1' or 'type:stone' in order to make your item stone.
 * You can find a list of types here: [Link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 * The setup tool auto-completes material names
 
-**`amount:<number>`**  
+`amount:<number>`  
 This should be clear.
 
 **`durability:<number>`**  
