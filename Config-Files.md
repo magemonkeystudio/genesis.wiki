@@ -19,17 +19,17 @@ These files are located in the `/genesis/lang` folder. Language files store the 
 
 Shop files are stored in `/genesis/shops` and this is where all your shop files are stored. This directory supports sub-directories to better organize your shop files.
 
-- `shops.yml`
+- `[shops.yml](shops.yml)`
 
 ---
 
 ## General Files
 
-- `config.yml`
+- `[config.yml](config.yml)`
     - The main settings of the plugin are configured here.
 - `ItemDataStorage.yml`
-- `messages.yml`
+- `[messages.yml](messages.yml)`
     - This file stores all the messages.
     - You can edit the messages in this file to your liking.
-- `pagelayout.yml`
+- `[pagelayout.yml](pagelayout.yml)`
     - This file allows you to set up global settings for your shops.
