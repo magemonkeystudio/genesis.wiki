@@ -12,7 +12,7 @@ This section provides a brief overview of the setup process for using the Genesi
 
 This section focuses on administrative tasks related to managing the Genesis plugin on your server, including commands, permissions, and configuration files.
 
-### [Commands](Commands.md)
+### [Commands](Commands)
 - Familiarize yourself with all available commands for managing Mirage features.
 
 ### [Permissions](Permissions.md)
