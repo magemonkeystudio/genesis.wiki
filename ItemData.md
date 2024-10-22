@@ -85,3 +85,12 @@ This **`potioneffect:<potion name>#<level>#<time in seconds>`** allows you to ad
   - durability:3 # if you use Spigot 1.13.* or below
   - 'playerhead: %player%'
 ```
+This **`customskull:<texture/mojang skin url>`** allows you to give skulls custom and fix textures which do not change when a player changes his skin. Once loaded by the client of the player these textures will stay loaded and are instantly displayed whenever the player re-opens the shop. 
+* You can find textures here: [Link](http://heads.freshcoal.com/), [Link2](https://minecraft-heads.com/).
+* Simply click a head and copy the texture value that is contained in the resulting string.
+```yaml
+
+  - type:PLAYER_HEAD
+  - durability:3 # if you use Spigot 1.13.* or below
+  - customskull:eyJ0aW1lc3RhbXAiOjE1NjM4OTg0MDQ0MzksInByb2ZpbGVJZCI6IjI4YTM4MjI4NjM4MjQwOWRhN2JkYTBkOGI2ZjBhYTk1IiwicHJvZmlsZU5hbWUiOiJBcmtvYmF0IiwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzEzOTAzNTkwMWM5YmIwM2VkNjlmY2MzMWM0YjYyNjgyODllMWE4MjZhZTgzMzI3ZmMyMWIwYjBkNDQzYzY1YjcifX19=
+```
