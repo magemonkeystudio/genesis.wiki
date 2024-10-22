@@ -76,3 +76,41 @@ This will display the players balance times 4 and will be updated whenever the s
 
 - `%left%`: Remaining amount after a purchase.
 - `%input%`: Latest input of the player.
+> Attention! If you put hashtags in the lore of items they by default result in a linebreak. If you want to display the hashtag or need it for a placeholder simply use “[hashtag]” to prevent it from causing a linebreak.
+
+## Placeholder Symbols
+
+These symbols can be used anywhere.
+
+> Attention!  You can use basically any UTF-8 character/symbol with Genesis configuration files and shops
+## Symbol Shortcuts
+
+- `[<3]` -> ❤
+- `[*]` -> ★
+- `[]` -> ✹
+- `[o]` -> ●
+- `[v]` -> ✔
+- `[+]` -> ♦
+- `->` -> ✦
+- `[%]` -> ♠
+- `[%%]` -> ♣
+- `[radioactive]` -> ☢
+- `[peace]` -> ☮
+- `[moon]` -> ☾
+- `[crown]` -> ♔
+- `[note]` -> ♩
+- `[snowman]` -> ☃
+- `[tools]` -> ⚒
+- `[swords]` -> ⚔
+- `[warn]` -> ⚠
+- `[left]` -> ←
+- `[right]` -> →
+- `[up]` -> ↑
+- `[down]` -> ↓
+- `[block]` -> █
+- `[and]` -> &
+- `[colon]` -> :
+- `[hashtag]` -> #
+
+
+
