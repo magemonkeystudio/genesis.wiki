@@ -1,12 +1,9 @@
-- **customskull:** `<texture/mojang skin url>`
-    - This allows you to give skulls custom, fixed textures that do not change when a player changes their skin.
-    - Once loaded by the player's client, the texture will remain cached and instantly displayed when re-opening the shop.
-    - You can find textures at the following links:
-        - [Link](#)
-        - [Link2](#)
-    - Simply click a head and copy the texture value contained in the resulting string.
-
-**Example:**
+**ItemData should contain at least two things: material type and amount.**  
 ```yaml
-customskull: http://textures.minecraft.net/texture/xxxxxxxxxxxxxxxxxxxxxx
+- 'type:STONE'
+- amount:10
 ```
+**Having problems reproducing an item?**
+* Simply type "/shop read" in game while holding an item. 
+* The information will be printed into chat
+* The information will also be printed to the `plugins/BossShopPro/ItemDataStorage.yml` file
