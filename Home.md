@@ -31,16 +31,16 @@ This section focuses on administrative tasks related to managing the Genesis plu
 
 ## Shop and Menu Settings
 
-### [ItemData](ItemData.md)
+### [ItemData](ItemData)
 - Each menu is made up of items called ItemData. Within each ItemData, there are many attributes like durability, type, potion effects, lore, etc.
 
-### [Reward Types](Reward-Types.md)
+### [Reward Types](Reward-Types)
 - Each menu item offers a distinct reward upon purchase by players.
 
-### [Price Types](Price-Types.md)
+### [Price Types](Price-Types)
 - Each shop item requires a specific payment from players to obtain the reward.
 
-### [Conditions](Conditions.md)
+### [Conditions](Conditions)
 - You have the flexibility to configure conditions that determine when a shop item will be presented to a player.
 
 ---
