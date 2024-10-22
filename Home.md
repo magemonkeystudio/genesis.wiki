@@ -2,7 +2,7 @@
 
 This section provides a brief overview of the setup process for using the Genesis plugin on your Minecraft server. It outlines the initial steps you need to take to get started.
 
-### [Getting Started](Getting-Started.md)
+### [Getting Started](Getting-Started)
 - Install Genesis on your Minecraft server.
 - Ensure the plugin is initialized properly.
 
@@ -15,16 +15,16 @@ This section focuses on administrative tasks related to managing the Genesis plu
 ### [Commands](Commands)
 - Familiarize yourself with all available commands for managing Mirage features.
 
-### [Permissions](Permissions.md)
+### [Permissions](Permissions)
 - Understand the permissions system and configure permissions as needed.
 
-### [Placeholders](Placeholders.md)
+### [Placeholders](Placeholders)
 - Utilize placeholders to visually display various statistics to players within your custom menus.
 
-### [Config Files](Config-Files.md)
+### [Config Files](Config-Files)
 - Review and customize configuration files to tailor Fabled to your server’s specifications.
 
-### [Supported Plugins](Supported-Plugins.md)
+### [Supported Plugins](Supported-Plugins)
 - Minecraft plugins that are compatible with Mirage, providing additional features and integration possibilities to enhance your Minecraft server.
 
 ---
@@ -49,18 +49,18 @@ This section focuses on administrative tasks related to managing the Genesis plu
 
 This section introduces additional addons available for the Genesis plugin, enhancing its functionality and expanding the features available to players.
 
-### [Quick Shops](Quick-Shops.md)
+### [Quick Shops](Quick-Shops)
 - Create vanilla shops faster with this addon.
 
 ### [Inventory Commands](Inventory-Commands.md)
 - Assign commands to items set locked to the hotbar slots. Works great with hub servers for server selection menus.
 
-### [Limited Uses](Limited-Uses.md)
+### [Limited Uses](Limited-Uses)
 - Limit how often items can be used and with additional time-based cooldown options.
 
-### [Multiple Currencies](Multiple-Currencies.md)
+### [Multiple Currencies](Multiple-Currencies)
 - Create an additional currency, giving you 3 total currency options.
 
-### [Player Shops](Player-Shops.md)
+### [Player Shops](Player-Shops)
 - Allow your players to create their own GUI menu shops.
     - No signs or chests needed for player shops!
