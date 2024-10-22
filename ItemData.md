@@ -101,10 +101,10 @@ enchantment: 16#5  # This also adds Sharpness V using the enchantment ID.
 
 ---
 <details>
-  <summary>Click to expand: BossShopPro and 1.13.1 Updates (BSP v2.0.0 [BETA])</summary>
+  <summary>Click to expand: BossShopPro (BSP v2.0.0 [BETA])</summary>
 
   ###################################################
-  ## For The Use of BossShopPro and 1.13.1 Updates ##
+  ##        For The Use of BossShopPro             ##
   ##             BSP v2.0.0 [BETA])                ##
   ###################################################
 
