@@ -85,6 +85,7 @@ This **`potioneffect:<potion name>#<level>#<time in seconds>`** allows you to ad
   - durability:3 # if you use Spigot 1.13.* or below
   - 'playerhead: %player%'
 ```
+## Custom Skull
 This **`customskull:<texture/mojang skin url>`** allows you to give skulls custom and fix textures which do not change when a player changes his skin. Once loaded by the client of the player these textures will stay loaded and are instantly displayed whenever the player re-opens the shop. 
 * You can find textures here: [Link](http://heads.freshcoal.com/), [Link2](https://minecraft-heads.com/).
 * Simply click a head and copy the texture value that is contained in the resulting string.
@@ -93,4 +94,58 @@ This **`customskull:<texture/mojang skin url>`** allows you to give skulls custo
   - type:PLAYER_HEAD
   - durability:3 # if you use Spigot 1.13.* or below
   - customskull:eyJ0aW1lc3RhbXAiOjE1NjM4OTg0MDQ0MzksInByb2ZpbGVJZCI6IjI4YTM4MjI4NjM4MjQwOWRhN2JkYTBkOGI2ZjBhYTk1IiwicHJvZmlsZU5hbWUiOiJBcmtvYmF0IiwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzEzOTAzNTkwMWM5YmIwM2VkNjlmY2MzMWM0YjYyNjgyODllMWE4MjZhZTgzMzI3ZmMyMWIwYjBkNDQzYzY1YjcifX19=
+```
+Mob Spawner
+This **`mobspawner:<mob name>`** allows you to make your item a working mobspawner with a pre-set mob type.
+* Requires the plugin [SilkSpawners](http://dev.bukkit.org/bukkit-plugins/silkspawners) or [EpicSpawners](https://www.spigotmc.org/resources/epicspawners-the-ultimate-spawner-plugin.32430/).
+* If you use EpicSpawners use the spawner identifier in the **`EpicSpawners/spawners.yml`** file instead of the Spigot mob name.
+* Note: do not change the name of the spawner, otherwise it will turn into a pig spawner.
+* List of available entity names: [Link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
+##Monster Egg
+This `**monsteregg:<mob name>**` allows making items a working monsteregg with a pre-set mobtype.
+* Requires the plugin [SilkSpawners](http://dev.bukkit.org/bukkit-plugins/silkspawners).
+* List of available entity names: [Link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
+## Flags
+**`hideflags:<flag1#flag2#flag3>`**
+Use **`hideflags:<flag1#flag2#flag3>`** for a fast way to hide flags. 
+* Examples:
+  * hideflags:all
+  * hideflags:HIDE_ATTRIBUTES
+  * hideflags:HIDE_ATTRIBUTES#HIDE_ENCHANTS
+  * Here you get a list of available flag names: [Link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html)
+## Unbreakable
+* Makes the item completely unbreakable.
+* Useful for adventure maps for example.
+```yaml
+    - unbreakable:true
+    - name:&f[&9&l%shopitemname%&f]
+#Make Sure Its on top Of Item Name (Tested On Spigot)
+```
+## Book
+This **`book:<title>#<author>`** adds title and author name to a written book.
+* Supports color codes and symbols.
+
+This **`bookpage:<page>#<text>`** adds text to the given book page.
+* Can be used multiple times per page in order to force a new line.
+* Example:
+```yaml
+    RewardType: ITEM
+    Reward:
+    - - type:WRITTEN_BOOK
+      - amount:1
+      - 'book:&lExample Book#&6Black_ixx'
+      - bookpage:1#Hello World. This is some text at page 1.&0
+      - bookpage:1#&0
+      - bookpage:1#&0Color codes:&0
+      - bookpage:1#&0&11 &22 &33 &44 &55 &66 &77 &88 &99 &00 &aa &bb &cc &dd &ee &ff&r &kk&r &ll&r &mm&r &nn&r &oo&r &rr&0
+      - bookpage:1#&0
+      - bookpage:1#&0
+      - bookpage:1#&0
+      - bookpage:1#&0
+      - bookpage:1#&0
+      - bookpage:1#&0
+      - bookpage:1#&0
+      - bookpage:1#&0End of page 1.
+      - bookpage:2#&4&l&nRules&0
+      - bookpage:2#&0- Do not &csteal&0
 ```
