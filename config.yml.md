@@ -1,5 +1,4 @@
-<yaml>
-```
+```yaml
 # Language:
 #
 # Supported languages:
