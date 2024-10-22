@@ -157,5 +157,65 @@ enchantment: 16#5  # This also adds Sharpness V using the enchantment ID.
   ID:71 | MINECRAFT:VANISHING_CURSE  
 
 </details>
+### `color:<red number>#<green number>#<blue number>`
 
+Use this attribute to dye your item (works with leather armor, potions, and other colorable materials).
+
+**Example:**
+```yaml
+color:110#10#140
+```
+Define the red, green, and blue values for the item's color.
+
+- You can find a list of RGB colors [here](http://www.farb-tabelle.de/de/farbtabelle.htm).
+
+---
+
+### `potion:<potion name>#<extended? true/false>#<upgraded? true/false>`
+
+This allows you to add vanilla potion effects to items. It can be used on items that support potion effects, including tipped arrows.
+
+**Example:**
+```yaml
+potion: MUNDANE#true#false
+```
+This makes the item a **Mundane I** potion with extended duration.
+
+- You can find a list of Potion types [here](#).
+- The setup tool allows you to choose between existing potion types quickly.
+
+---
+
+### `potioneffect:<potion name>#<level>#<time in seconds>`
+
+This allows you to add custom potion effects to items. Can be used on items that support potion effects.
+
+**Example:**
+```yaml
+potioneffect: STRENGTH#1#600
+```
+This adds a **Strength II** potion effect lasting 10 minutes.
+
+- You can find a list of Potion effect types [here](#).
+
+---
+
+### `playerhead:<name>`
+
+This allows you to set the name of player heads. **Important**: This can only be used on skulls (`SKULL_ITEM`).
+
+**Example:**
+```yaml
+playerhead: Herobrine
+```
+This turns the skull into a **Herobrine head**.
+
+- To get player heads, set the material to `SKULL_ITEM` (`type: SKULL_ITEM`).
+- Make sure to use `"durability:3"` for Spigot 1.13.* or below.
+```yaml
+  - type:PLAYER_HEAD
+  - durability:3 # if you use Spigot 1.13.* or below
+  - 'playerhead: %player%'
+```
+---
 
