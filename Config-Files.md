@@ -25,7 +25,7 @@ Shop files are stored in `/genesis/shops` and this is where all your shop files 
 
 ## General Files
 
-- `[config.yml](config.yml)`
+- [config.yml](config.yml)
     - The main settings of the plugin are configured here.
 - `ItemDataStorage.yml`
 - `[messages.yml](messages.yml)`
