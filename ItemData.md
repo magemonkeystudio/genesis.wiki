@@ -10,25 +10,23 @@
 
 **There are many different kinds of attributes you can use:**
 
-`type:<type>`  
+**`type:<type>`**  
 This defines the material of the item. .You can for example use 'type:1' or 'type:stone' in order to make your item stone.
 * You can find a list of types here: [Link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 * The setup tool auto-completes material names
 
-`amount:<number>`  
+**`amount:<number>`**  
 This should be clear.
 
 **`durability:<number>`**  
 Durability does different things. For example it defines the damage of Armor/Weapons/Tools and it defines the color of wool.
 
-custommodeldata:<number>
+**`custommodeldata:<number>`**  
 Custom Model Data allows you to change the texture of an item (using a resource pack) based off the number you provide in the config. This is great if you have a resource pack for your server because you can design each item to have multiple different looks!
 
-name:<name>
+**`name:<name>`**
 This is the displayed name of the item.
-
-    Supported placeholders and symbols: [Link](https://www.spigotmc.org/wiki/bossshoppro-placeholders/)
-
+* Supported placeholders and symbols: [Link](https://www.spigotmc.org/wiki/bossshoppro-placeholders/)
 You want an empty item name? A dirty workaround would be using color codes only: "name:&1".
 
 
