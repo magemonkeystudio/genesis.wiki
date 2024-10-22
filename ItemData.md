@@ -217,5 +217,19 @@ This turns the skull into a **Herobrine head**.
   - durability:3 # if you use Spigot 1.13.* or below
   - 'playerhead: %player%'
 ```
+### `customskull:<texture/mojang skin url>`
+
+This allows you to give skulls custom, fixed textures that do not change when a player changes their skin. Once the texture is loaded by the player's client, it will remain cached and instantly displayed whenever the player re-opens the shop.
+
+- You can find textures at [Link](#) or [Link2](#).
+- Simply click a head and copy the texture value that is contained in the resulting string.
+
+**Example:**
+```yaml
+customskull: http://textures.minecraft.net/texture/xxxxxxxxxxxxxxxxxxxxxx
+```
+
+This ensures the skull keeps the same appearance regardless of any player skin changes.
+
 ---
 
