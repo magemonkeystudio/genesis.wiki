@@ -58,3 +58,23 @@ Use this `enchantment:<enchantment name>#<level>` attribute to enchant your item
 ^Example: `enchantment:damage_all#5` or `enchantment:16#5` <- This would add Sharpness V to your item.
 * Here you can find a list of Enchantments: [Link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
 * The setup tool auto-completes enchantment names
+## Color
+Use `color:<red number>#<green number>#<blue number>` this attribute to dye your item (works with leather armor, potions and other colorable material).
+* Example: 'color:110#10#140'
+* You can find a list of RGB colors [here](http://www.farb-tabelle.de/de/farbtabelle.htm)
+## Potion
+This `potion:<potion name>#<extended? true/false>#<upgraded? <true/false>` allows you to add vanilla potion effects to items. Can be used on items which support potioneffects only including even tipped arrows!
+* Example: `potion:MUNDANE#true#false` <- This would make the item a mundane I potion with extended duration.
+* Here you can find a list of Potion types: [Link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)
+* The setup tool allows to choose between the existing potion types quickly
+## Potion Effect
+This `potioneffect:<potion name>#<level>#<time in seconds>` allows you to add custom potion effects to items. Can be used on items which support potioneffects only!
+* Example: `potioneffect:STRENGTH#1#600` <- This would add a strength II potion effect which would last 10 minutes.
+* Here you can find a list of Potion effect types: [Link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
+* The setup tool allows to choose between the existing potion effect types quickly
+## Player Head
+* This `playerhead:<name>` allows you to set the name of skulls.
+* IMPORTANT: You can only use this attribute on skulls ("SKULL_ITEM").
+* Example: `playerhead:Herobrine` <- This would transform the skull into a Herobrine head.
+* IMPORTANT: In order to get Playerheads you need to set the material to `SKULL_ITEM `.
+* Also, make sure to use `durability:3` if you use Spigot 1.13.* or below.
