@@ -19,7 +19,7 @@ These files are located in the `/genesis/lang` folder. Language files store the 
 
 Shop files are stored in `/genesis/shops` and this is where all your shop files are stored. This directory supports sub-directories to better organize your shop files.
 
-- `[shops.yml](shops.yml)`
+- [shops.yml](shops.yml)
 
 ---
 
