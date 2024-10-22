@@ -83,5 +83,79 @@ item:
 - 'lore:Line 4'
 - 'lore:Line 5'
 ```
+### `enchantment:<enchantment name>#<level>`
+
+Use this attribute to enchant your item. You can specify the enchantment name and its level. 
+
+**Example:**
+```yaml
+enchantment: damage_all#5  # This adds Sharpness V to the item.
+```
+or
+```yaml
+enchantment: 16#5  # This also adds Sharpness V using the enchantment ID.
+```
+
+- You can find a list of enchantments [here](#).
+- The setup tool auto-completes enchantment names.
+
+---
+<details>
+  <summary>Click to expand: BossShopPro and 1.13.1 Updates (BSP v2.0.0 [BETA])</summary>
+
+  ###################################################
+  ## For The Use of BossShopPro and 1.13.1 Updates ##
+  ##             BSP v2.0.0 [BETA])                ##
+  ###################################################
+
+  # Armor Enchants
+  ID:0 | MINECRAFT:PROTECTION  
+  ID:1 | MINECRAFT:FIRE_PROTECTION  
+  ID:2 | MINECRAFT:FEATHER_FALLING  
+  ID:3 | MINECRAFT:BLAST_PROTECTION  
+  ID:4 | MINECRAFT:PROJECTILE_PROTECTION  
+  ID:5 | MINECRAFT:RESPIRATION  
+  ID:6 | MINECRAFT:AQUA_AFFINITY  
+  ID:7 | MINECRAFT:THORNS  
+  ID:8 | MINECRAFT:DEPTH_STRIDER  
+  ID:9 | MINECRAFT:FROST_WALKER  
+  ID:10 | MINECRAFT:BINDING_CURSE  
+
+  # Sword Enchants
+  ID:16 | MINECRAFT:SHARPNESS  
+  ID:17 | MINECRAFT:SMITE  
+  ID:18 | MINECRAFT:BANE_OF_ARTHROPODS  
+  ID:19 | MINECRAFT:KNOCKBACK  
+  ID:20 | MINECRAFT:FIRE_ASPECT  
+  ID:21 | MINECRAFT:LOOTING  
+  ID:22 | MINECRAFT:SWEEPING  
+
+  # Tools Enchants
+  ID:32 | MINECRAFT:EFFICIENCY  
+  ID:33 | MINECRAFT:SILK_TOUCH  
+  ID:34 | MINECRAFT:UNBREAKING  
+  ID:35 | MINECRAFT:FORTUNE  
+
+  # Bow Enchants
+  ID:48 | MINECRAFT:POWER  
+  ID:49 | MINECRAFT:PUNCH  
+  ID:50 | MINECRAFT:FLAME  
+  ID:51 | MINECRAFT:INFINITY  
+
+  # Fishing Rod Enchants
+  ID:61 | MINECRAFT:LUCK_OF_THE_SEA  
+  ID:62 | MINECRAFT:LURE  
+
+  # Trident Enchants
+  ID:65 | MINECRAFT:LOYALTY  
+  ID:66 | MINECRAFT:IMPALING  
+  ID:67 | MINECRAFT:RIPTIDE  
+  ID:68 | MINECRAFT:CHANNELING  
+
+  # Most Items Enchants
+  ID:70 | MINECRAFT:MENDING  
+  ID:71 | MINECRAFT:VANISHING_CURSE  
+
+</details>
 
 
