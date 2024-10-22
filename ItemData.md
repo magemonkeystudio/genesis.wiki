@@ -80,3 +80,8 @@ This **`potioneffect:<potion name>#<level>#<time in seconds>`** allows you to ad
 * Example: **``playerhead:Herobrine``** <- This would transform the skull into a Herobrine head.
 * IMPORTANT: In order to get Playerheads you need to set the material to **`SKULL_ITEM`**.
 * Also, make sure to use ``durability:3`` if you use Spigot 1.13.* or below.
+```yaml
+  - type:PLAYER_HEAD
+  - durability:3 # if you use Spigot 1.13.* or below
+  - 'playerhead: %player%'
+```
