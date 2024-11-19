@@ -1,5 +1,5 @@
 ## Permissions
-
+* No perms are given by default to players.
 ```yaml
 genesis.open:
     Allows opening all shops via sign/command
