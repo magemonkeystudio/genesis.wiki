@@ -1,44 +1,94 @@
-## 🧩 Genesis Addons & Supported Plugins
+# Genesis
 
-Genesis supports two kinds of integrations: **custom Genesis Addons** and **support for external plugins**.
+**Genesis** is a powerful and flexible GUI and shop system plugin for Minecraft servers. It allows you to build completely custom inventory menus for shops, kits, warps, commands, and more — all through simple configuration files.
+
+> Formerly known as **BossShopPro**, Genesis is maintained by MageMonkeyStudio and extends far beyond its predecessor with cleaner logic, better integrations, and full developer support.
+
+---
+
+## ✨ Features
+
+- Fully customizable chest menus and shops
+- Reward players with items, money, commands, permissions, and more
+- Use multiple price types: money, points, items, exp, etc.
+- Add conditions to show or hide buttons dynamically
+- Full PlaceholderAPI support
+- Built-in support for popular plugins (Vault, MythicMobs, ItemsAdder, etc.)
+- Async-safe support for Folia
+- Developer API for registering custom logic
+
+---
+
+## 📘 Wiki Structure
+
+### 🔧 Setup
+- [[Installation]] – How to install Genesis and its dependencies
+- [[plugin.yml]] – Core plugin registration file
+- [[config.yml]] – Global plugin settings
+- [[messages.yml]] – Message and language configuration
+- [[pagelayout.yml]] – GUI layout and pagination
+
+### 🛍️ Shops
+- [[Creating Shops]] – How to make shops and menus
+- [[Commands.yml]] – Example shop: warps and commands
+- [[PointShop.yml]] – Example shop: currency exchange
+- [[GameShop.yml]], [[HugeShop.yml]], etc. – More examples
+
+### 💰 Logic System
+- [[Reward Types]] – What players receive
+- [[Price Types]] – What players must pay
+- [[Conditions]] – Show/hide buttons based on logic
+- [[ItemData]] – Modify items with custom tags, flags, and meta
+
+### 🧩 Developer Info
+- [[Genesis API]] – How to use the public API
+- [[Events]] – Hook into Genesis behavior
+- [[Addon Integration]] – How to build your own Genesis Addon
+
+---
+
+## 🧩 Genesis Addons & Supported Plugins
 
 ### 🔌 Genesis Addons
 
-Genesis Addons are standalone plugins developed to extend Genesis with new functionality. These addons register custom:
+The following addons are developed specifically to extend Genesis:
 
-- `RewardType`s – e.g. give custom tokens, run advanced effects
-- `PriceType`s – e.g. consume special resources or plugin-specific currencies
-- `ConditionType`s – e.g. check factions, territories, cooldowns
-- `ItemDataPart`s – e.g. for rendering or parsing unique item data
+> **Available Addons:**
+> - *Coming soon...*
 
-Addons are registered at runtime and can hook into Genesis using the provided public API. See [[Addon Integration]] for how to create your own addon.
+Genesis Addons can register new reward types, price types, conditions, and item data parts to expand what Genesis can do.
 
-> Example Addons:
-> - `Genesis-Divinity` – Adds support for Divinity skills, item data, and socket-based logic.
-> - `Genesis-Codex` – Adds support for unlocking entries from shops or menus.
+See [[Addon Integration]] to learn how to create and register your own addon.
 
 ---
 
 ### 🤝 Supported Plugins
 
-Genesis has out-of-the-box support for many common plugins:
+Genesis supports many popular Minecraft plugins out of the box:
 
-- **Vault** – Money economy
+- **Vault** – Economy system
 - **PlayerPoints** – Points-based currency
-- **TokenManager** – Token integration
-- **Jobs** – Job-based pricing/rewards
-- **VotingPlugin** – Voting shop integration
-- **Gringotts** – Item-based currency
-- **MythicMobs** – Rewarding mobs and handling placeholders
-- **Kingdoms** – Kingdom-based condition checks
-- **ItemsAdder** – Custom item format support
-- **GadgetsMenu** – Cosmetics menu hooks (via local JAR)
-- **MagicCosmetics**
-- **EpicSpawners**, **SilkSpawners** – Mob spawner features
-- **PlaceholderAPI** – Dynamic placeholders in conditions and item data
-- **BungeeCord** – Remote commands and cross-server shops
-- **Folia** – Safe multi-threading via Folia scheduler support
+- **TokenManager** – Tokens for price/reward
+- **Jobs** – Jobs-based pricing
+- **VotingPlugin** – Reward shops based on votes
+- **Gringotts** – Item-based currency support
+- **MythicMobs** – Reward integrations and placeholders
+- **Kingdoms** – Custom condition support
+- **ItemsAdder** – Display and item data integration
+- **GadgetsMenu** – Cosmetic shop integration (via local JAR)
+- **MagicCosmetics** – Cosmetic rewards
+- **EpicSpawners**, **SilkSpawners** – Spawner item support
+- **PlaceholderAPI** – Placeholder support in menus, rewards, prices, and conditions
+- **BungeeCord** – Remote server switching or command execution
+- **Folia** – Safe async support via Folia scheduler
 
-See the [[Installation]] page for required dependencies and optional integration steps.
+See [[Installation]] for dependency details and setup.
+
+---
+
+## 📎 Links
+
+- [Spigot Resource Page](https://www.spigotmc.org/resources/genesis-custom-gui-and-shop-creator-by-magemonkey-studio-formerly-bossshoppro.104824/)
+- [GitHub Repository](https://github.com/magemonkeystudio/genesis)
 
 ---
