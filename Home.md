@@ -23,7 +23,7 @@
 
 ### 🔧 Setup
 - [[Installation]] – How to install Genesis and its dependencies
-- [[Commands]] – All available `/genesis` and `/bossshop` commands
+- [[Commands]] – All available `/genesis` commands
 - [[Permissions]] – Permission nodes for accessing shops, features, and admin tools
 - [[Placeholders]] – List of supported placeholders, including PlaceholderAPI and internal values
 
