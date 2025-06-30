@@ -1,4 +1,3 @@
-Welcome to the genesis wiki!
 # Genesis
 
 **Genesis** is a powerful and flexible GUI and shop system plugin for Minecraft servers. It allows you to build completely custom inventory menus for shops, kits, warps, commands, and more — all through simple configuration files.
@@ -24,11 +23,10 @@ Welcome to the genesis wiki!
 
 ### 🔧 Setup
 - [[Installation]] – How to install Genesis and its dependencies
+- [[plugin.yml]] – Core plugin registration file
 - [[config.yml]] – Global plugin settings
 - [[messages.yml]] – Message and language configuration
 - [[pagelayout.yml]] – GUI layout and pagination
-- [[BugFinder.yml]] – Debugging and issue detection
-- [[ItemDataStorage.yml]] – Item save/load behavior and format
 
 ### 🛍️ Shops
 - [[Creating Shops]] – How to make shops and menus
@@ -64,9 +62,7 @@ The following addons are developed specifically to extend Genesis:
 > **Available Addons:**
 > - *Coming soon...*
 
-Genesis Addons can register new reward types, price types, conditions, and item data parts to expand what Genesis can do.
-
-See [[Addon Integration]] to learn how to create and register your own addon.
+Genesis Addons are optional and not included in a default installation.
 
 ---
 
