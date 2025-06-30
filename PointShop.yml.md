@@ -1,6 +1,10 @@
-# PointShop — Convert Between Points and Money
+# PointShop — Buy Points and Exchange Back for Money
 
-This shop allows players to purchase points using money, or convert points back into money. The currency system supports both types using `RewardType` and `PriceType`.
+This shop file allows players to purchase **points using money**, and optionally convert **points back into money**. It requires a compatible plugin that supports the `%balancepoints%` placeholder and point transactions.
+
+> ⚠️ **Important:** You must have a **supported points plugin** installed for this shop to work. Examples include:
+> - PlayerPoints: https://www.spigotmc.org/resources/playerpoints.80745/
+> - Any plugin compatible with `%balancepoints%` and Vault (for economy integration)
 
 ---
 
@@ -14,16 +18,16 @@ signs:
   NeedPermissionToCreateSign: true
 ```
 
-- **ShopName**: Must match the filename (`PointShop.yml`)
-- **DisplayName**: Shown at the top of the GUI
-- **text**: The sign format used to open the shop
-- **NeedPermissionToCreateSign**: Requires `genesis.createsign` to place a sign
+- `ShopName` must match the file name (`PointShop.yml`)
+- `DisplayName` is shown at the top of the GUI
+- `text` controls the label required to create a usable sign
+- `NeedPermissionToCreateSign` requires `genesis.createSign` to make the sign
 
 ---
 
-## Exchange: Buy Points With Money
+## Example Items
 
-Each entry below lets the player spend a certain amount of **money** to receive **points**.
+### Buy Points with Money
 
 ```yaml
 100Points:
@@ -41,20 +45,38 @@ Each entry below lets the player spend a certain amount of **money** to receive 
   InventoryLocation: 1
 ```
 
-- **RewardType: POINTS** — Player receives points.
-- **PriceType: MONEY** — Cost is in in-game money.
-- **%reward%** and **%price%** placeholders dynamically show item values.
-- **Message** uses **%left%** to show remaining balance.
+- `RewardType: POINTS` adds points to the player's balance
+- `PriceType: MONEY` deducts money using Vault
+- `%reward%` dynamically shows the point amount
+- `%price%` shows the cost, `%left%` is the player's new balance
 
-This format repeats for:
-- `500Points`: 500 points for $5000
-- `1000Points`: 1000 points for $10000
+You can repeat this format with higher values:
+
+```yaml
+500Points:
+  MenuItem:
+    - type:DIAMOND
+    - amount:5
+    - name:&6%reward%
+    - 'lore:&cPrice: %price%'
+  Reward: 500
+  Price: 5000
+  InventoryLocation: 2
+
+1000Points:
+  MenuItem:
+    - type:DIAMOND
+    - amount:10
+    - name:&6%reward%
+    - 'lore:&cPrice: %price%'
+  Reward: 1000
+  Price: 10000
+  InventoryLocation: 3
+```
 
 ---
 
-## Exchange: Buy Money With Points
-
-These let the player spend **points** to receive **money**.
+### Buy Money with Points
 
 ```yaml
 500Money:
@@ -72,18 +94,37 @@ These let the player spend **points** to receive **money**.
   InventoryLocation: 19
 ```
 
-- **RewardType: MONEY** — Player receives money.
-- **PriceType: POINTS** — Cost is in points.
+This section works the same way in reverse:
+- Spend **points** to receive **money**
+- Use `PriceType: POINTS` and `RewardType: MONEY`
 
-Also available:
-- `1000Money`: 1000 money for 200 points
-- `5000Money`: 5000 money for 1000 points
+Two more examples:
+
+```yaml
+1000Money:
+  MenuItem:
+    - type:EMERALD
+    - amount:10
+    - name:&6%reward%
+    - 'lore:&cPrice: %price%'
+  Reward: 1000
+  Price: 200
+  InventoryLocation: 20
+
+5000Money:
+  MenuItem:
+    - type:EMERALD
+    - amount:50
+    - name:&6%reward%
+    - 'lore:&cPrice: %price%'
+  Reward: 5000
+  Price: 1000
+  InventoryLocation: 21
+```
 
 ---
 
-## Back Button
-
-Returns the player to the main menu.
+### Back Button
 
 ```yaml
 Back:
@@ -100,4 +141,5 @@ Back:
   InventoryLocation: 27
 ```
 
----
+This item returns the player to the main menu by opening the `menu` shop.
+
