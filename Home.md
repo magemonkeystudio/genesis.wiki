@@ -23,9 +23,41 @@
 
 ### 🔧 Setup
 - [[Installation]] – How to install Genesis and its dependencies
-- [[config.yml]] – Global plugin settings
-- [[messages.yml]] – Message and language configuration
-- [[pagelayout.yml]] – GUI layout and pagination
+- [[plugin.yml]] – Core plugin registration file
+
+### ⚙️ Configuration (`config.yml`)
+- [[Language]]
+- [[ReloadAfterCreateShop]]
+- [[EnableSigns]]
+- [[MainShop]]
+- [[HideItemsPlayersDoNotHavePermissionsFor]]
+- [[CanPlayersSellItemsWithGreaterEnchants]]
+- [[EnableTransactionLog]]
+- [[SearchSubfoldersForShops]]
+- [[AllowUnsafeEnchantments]]
+- [[AllowSellingDamagedItems]]
+- [[CheckStackSize]]
+- [[InventoryFullDropItems]]
+- [[ClickDelay]]
+- [[ClickSpamKick]]
+- [[MaxLineLength]]
+- [[InputTimeout]]
+- [[MoneyDisplay]]
+- [[PointsDisplay]]
+- [[NumberDisplay]]
+- [[SellAllPlaceholderShowFinalReward]]
+- [[ExpUseLevels]]
+- [[AutoRefreshDelay]]
+- [[ServerPinging]]
+- [[BungeeCord]]
+- [[MultiplierGroups]]
+- [[PointsPlugin]]
+- [[Sound]]
+
+### 🗣️ Language & Display
+- [[Language]] – Hub for all language files (`/lang/`)
+- [[messages.yml]] – Customize plugin messages
+- [[pagelayout.yml]] – Controls GUI layout, pagination, and shop size
 
 ### 🛍️ Shops
 - [[Creating Shops]] – How to make shops and menus
@@ -39,11 +71,6 @@
 - [[Price Types]] – What players must pay
 - [[Conditions]] – Show/hide buttons based on logic
 - [[ItemData]] – Modify items with custom tags, flags, and meta
-
-### 🌐 Language
-- [[lang/en-us.yml]] – English language file
-- [[lang/es-es.yml]] – Spanish language file
-- [[lang/zh-cn.yml]] – Chinese language file
 
 ### 🧩 Developer Info
 - [[Genesis API]] – How to use the public API
