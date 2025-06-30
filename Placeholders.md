@@ -91,23 +91,29 @@ Supported operators:
 
 These symbols can be used anywhere in your texts:
 
-| Code | Output | | Code | Output |
-|------|--------| |------|--------|
-| `[<3]` | ❤ | `[x]` | ✦ |
-| `[*]` | ★ | `[%]` | ♠ |
-| `[]` | ✹ | `[%%]` | ♣ |
-| `[o]` | ● | `[radioactive]` | ☢ |
-| `[v]` | ✔ | `[peace]` | ☮ |
-| `[+]` | ♦ | `[moon]` | ☾ |
-| `[crown]` | ♔ | `[note]` | ♩ |
-| `[snowman]` | ☃ | `[tools]` | ⚒ |
-| `[swords]` | ⚔ | `[warn]` | ⚠ |
-| `[left]` | ← | `[right]` | → |
-| `[up]` | ↑ | `[down]` | ↓ |
-| `[block]` | █ | `[and]` | `&` |
-| `[colon]` | `:` | `[hashtag]` | `#` |
+| Code              | Symbol | Code            | Symbol |
+|-------------------|--------|------------------|--------|
+| `[<3]`            | ❤      | `[x]`            | ✦      |
+| `[*]`             | ★      | `[%]`            | ♠      |
+| `[]`              | ✹      | `[%%]`           | ♣      |
+| `[o]`             | ●      | `[radioactive]`  | ☢      |
+| `[v]`             | ✔      | `[peace]`        | ☮      |
+| `[+]`             | ♦      | `[moon]`         | ☾      |
+| `[crown]`         | ♔      | `[note]`         | ♩      |
+| `[snowman]`       | ☃      | `[tools]`        | ⚒      |
+| `[swords]`        | ⚔      | `[warn]`         | ⚠      |
+| `[left]`          | ←      | `[right]`        | →      |
+| `[up]`            | ↑      | `[down]`         | ↓      |
+| `[block]`         | █      | `[and]`          | &      |
+| `[colon]`         | :      | `[hashtag]`      | #      |
+| `[heart]`         | ❤      | `[star]`         | ★      |
+| `[circle]`        | ●      | `[snowflake]`    | ❄      |
+| `[arrowup]`       | ↑      | `[arrowdown]`    | ↓      |
+| `[arrowleft]`     | ←      | `[arrowright]`   | →      |
+| `[warning]`       | ⚠      |                  |        |
 
-> `[hashtag]` is especially useful, as `#` normally breaks lore lines. Use `[hashtag]` to display the actual symbol.
+> Use `[hashtag]` instead of `#` in lore to prevent unintentional line breaks.
+
 
 ---
 
