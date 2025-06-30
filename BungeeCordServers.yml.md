@@ -1,10 +1,10 @@
 # 🧭 BungeeCordServers.yml
 
-This shop provides teleport buttons to various Minecraft servers using **BungeeCord integration**. It showcases how to set up a teleport hub that connects players to different sub-servers without requiring any price or item exchange.
+This shop allows players to connect to other Minecraft servers via BungeeCord. Each menu item functions as a server selector button, redirecting players to a different target server defined in your BungeeCord proxy.
 
 ---
 
-## 🔖 Metadata
+## 🛍️ Shop Metadata
 
 ```yaml
 ShopName: BungeeCordServers
@@ -14,81 +14,163 @@ signs:
   NeedPermissionToCreateSign: true
 ```
 
-- **ShopName**: The internal name of the shop file.
-- **DisplayName**: How the shop appears in GUIs or titles.
+- **ShopName**: Internal name used by Genesis.
+- **DisplayName**: How the shop name appears in GUI titles and signs.
 - **signs**:
-  - `text`: What must be written on a sign to open this shop.
-  - `NeedPermissionToCreateSign`: Whether a permission is required to place signs that open this shop.
+  - `text`: Required text to activate the shop via sign.
+  - `NeedPermissionToCreateSign`: Prevents unauthorized sign creation.
 
 ---
 
-## 📌 Shop Items
+## 🛎️ Menu Items
 
-Each button connects the player to a different BungeeCord server when clicked.
-
-| Slot | Server Name | Block | RewardType | Reward (Server) |
-|------|-------------|--------|------------|-----------------|
-| 2    | Earth Game  | BROWN_TERRACOTTA | `BUNGEECORDSERVER` | `earthgame` |
-| 3    | Creative    | BLUE_TERRACOTTA  | `BUNGEECORDSERVER` | `creative` |
-| 4    | Hunger Games | YELLOW_TERRACOTTA | `BUNGEECORDSERVER` | `hungergames` |
-| 5    | Survival    | BLACK_TERRACOTTA | `BUNGEECORDSERVER` | `survival` |
-| 6    | PvP         | RED_TERRACOTTA   | `BUNGEECORDSERVER` | `pvp` |
-| 7    | Factions    | PURPLE_TERRACOTTA | `BUNGEECORDSERVER` | `factions` |
-| 8    | ZombieV     | GREEN_TERRACOTTA | `BUNGEECORDSERVER` | `zombiev` |
-
----
-
-### 🧩 Sample Entry Breakdown
+Each entry opens a connection to a different server using `RewardType: BUNGEECORDSERVER`. No currency is required (`PriceType: NOTHING`).
 
 ```yaml
-EarthGame:
-  MenuItem:
-    - type:BROWN_TERRACOTTA
-    - amount:1
-    - name:&aEarth Game
-    - lore:&7Click to connect!
-    - durability:3
-  RewardType: BUNGEECORDSERVER
-  Reward: earthgame
-  PriceType: NOTHING
-  ExtraPermission: ''
-  InventoryLocation: 2
+shop:
+  EarthGame:
+    MenuItem:
+      - type:BROWN_TERRACOTTA
+      - amount:1
+      - name:&aEarth Game
+      - lore:&7Click to connect!
+      - durability:3
+    RewardType: BUNGEECORDSERVER
+    Reward: earthgame
+    PriceType: NOTHING
+    ExtraPermission: ''
+    InventoryLocation: 2
+
+  Creative:
+    MenuItem:
+      - type:BLUE_TERRACOTTA
+      - amount:1
+      - name:&aCreative
+      - lore:&7Click to connect!
+    RewardType: BUNGEECORDSERVER
+    Reward: creative
+    PriceType: NOTHING
+    ExtraPermission: ''
+    InventoryLocation: 3
+
+  HungerGames:
+    MenuItem:
+      - type:YELLOW_TERRACOTTA
+      - amount:1
+      - name:&aHunger Games
+      - lore:&7Click to connect!
+    RewardType: BUNGEECORDSERVER
+    Reward: hungergames
+    PriceType: NOTHING
+    ExtraPermission: ''
+    InventoryLocation: 4
+
+  Survival:
+    MenuItem:
+      - type:BLACK_TERRACOTTA
+      - amount:1
+      - name:&aSurvival
+      - lore:&7Click to connect!
+    RewardType: BUNGEECORDSERVER
+    Reward: survival
+    PriceType: NOTHING
+    ExtraPermission: ''
+    InventoryLocation: 5
+
+  PvP:
+    MenuItem:
+      - type:RED_TERRACOTTA
+      - amount:1
+      - name:&aPvP
+      - lore:&7Click to connect!
+    RewardType: BUNGEECORDSERVER
+    Reward: pvp
+    PriceType: NOTHING
+    ExtraPermission: ''
+    InventoryLocation: 6
+
+  Factions:
+    MenuItem:
+      - type:PURPLE_TERRACOTTA
+      - amount:1
+      - name:&aFactions
+      - lore:&7Click to connect!
+    RewardType: BUNGEECORDSERVER
+    Reward: factions
+    PriceType: NOTHING
+    ExtraPermission: ''
+    InventoryLocation: 7
+
+  ZombieV:
+    MenuItem:
+      - type:GREEN_TERRACOTTA
+      - amount:1
+      - name:&aZombieV &6&ONew!
+      - lore:&7Click to connect!
+    RewardType: BUNGEECORDSERVER
+    Reward: zombiev
+    PriceType: NOTHING
+    ExtraPermission: ''
+    InventoryLocation: 8
 ```
 
-- **MenuItem**: Sets item icon, name, and lore.
-- **RewardType**: `BUNGEECORDSERVER` opens a connection to another server.
-- **Reward**: The server identifier.
-- **PriceType**: `NOTHING`, so no cost to use this item.
-- **InventoryLocation**: Slot position in the GUI.
-
 ---
 
-## ✅ Use Case
+## 🔌 Required BungeeCord Configuration
 
-Create server selector menus that:
-- Require no currency or conditions.
-- Provide a polished hub-like experience.
-- Work with signs or command-based opening.
-
-> 🛠 Make sure your BungeeCord setup is correctly configured for server teleportation.
+Each `Reward:` value must match a server ID in your BungeeCord `config.yml` file:
 
 ```yaml
-# In config.yml
-ServerPinging:
-  Enabled: true
-  List:
-    - earthgame:127.0.0.1:25565
-    - creative:127.0.0.1:25566
+servers:
+  earthgame:
+    address: 127.0.0.1:25565
+    motd: "&aEarth Game Server"
+    restricted: false
+
+  creative:
+    address: 127.0.0.1:25566
+    motd: "&bCreative Server"
+    restricted: false
+
+  hungergames:
+    address: 127.0.0.1:25567
+    motd: "&eHunger Games Arena"
+    restricted: false
+
+  survival:
+    address: 127.0.0.1:25568
+    motd: "&2Survival Realm"
+    restricted: false
+
+  pvp:
+    address: 127.0.0.1:25569
+    motd: "&cPvP Zone"
+    restricted: false
+
+  factions:
+    address: 127.0.0.1:25570
+    motd: "&dFactions Warzone"
+    restricted: false
+
+  zombiev:
+    address: 127.0.0.1:25571
+    motd: "&aZombieV &6&ONew!"
+    restricted: false
 ```
 
+> 🔐 `Reward:` in the shop config must exactly match the server key under `servers:`.
+
 ---
+
+## 🔐 Permissions
+
 ```yaml
-Permission to use signs:
+genesis.open.command.BungeeCordServers
 genesis.open.sign.BungeeCordServers
 ```
-```yaml
-Permission to open via command:
-genesis.open.command.BungeeCordServers
-```
 
-Return to **[Shops](Shops)**.
+Use these to control access to open the shop via command or sign.
+
+---
+
+[← Back to Shops](Shops)
