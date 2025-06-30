@@ -1,1 +1,0 @@
-The pagelayout file allows you to setup global settings for your shops and menus.
