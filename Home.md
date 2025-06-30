@@ -23,7 +23,6 @@
 
 ### 🔧 Setup
 - [[Installation]] – How to install Genesis and its dependencies
-- [[plugin.yml]] – Core plugin registration file
 - [[config.yml]] – Global plugin settings
 - [[messages.yml]] – Message and language configuration
 - [[pagelayout.yml]] – GUI layout and pagination
