@@ -23,7 +23,6 @@
 
 ### 🔧 Setup
 - [[Installation]] – How to install Genesis and its dependencies
-- [[plugin.yml]] – Core plugin registration file
 - [[Commands]] – All available `/genesis` and `/bossshop` commands
 - [[Permissions]] – Permission nodes for accessing shops, features, and admin tools
 - [[Placeholders]] – List of supported placeholders, including PlaceholderAPI and internal values
