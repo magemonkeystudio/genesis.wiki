@@ -1,8 +1,8 @@
 # Commands
 
-Genesis provides a simple and powerful set of commands for opening shops, managing menus, and debugging shop items.
+Genesis provides a set of commands for interacting with shops, managing players, and controlling plugin functionality.
 
-> ✅ All commands use the `/shop` or `/genesis` prefix. There are no BossShop commands.
+All commands use the `/shop` or `/genesis` prefix.
 
 ---
 
@@ -10,19 +10,22 @@ Genesis provides a simple and powerful set of commands for opening shops, managi
 
 | Command | Description |
 |--------|-------------|
-| `/shop` | Opens the **main shop** defined by `MainShop` in `config.yml`. |
-| `/shop <shop> [input]` | Opens the specified shop. Optionally includes input for ForceInput fields. |
-| `/shop open <shop> <player> [input]` | Opens a shop for another player. Useful for automation or menus triggered remotely. |
-| `/shop close <player>` | Closes the open shop for the specified player. |
-| `/shop reload` | Reloads all Genesis configuration files, shops, language files, and installed addons. |
-| `/shop read` | Prints a structured representation of the item in your hand. Useful when creating shop item definitions. |
-| `/shop simulate <player> <shop> <shopitem>` | Simulates the player clicking the specified shop item. Useful for testing or command triggers. |
+| `/shop` | Opens the main shop defined in `config.yml` under `MainShop:`. |
+| `/shop <shop> [input]` | Opens a specific shop, optionally passing input for ForceInput fields. |
+| `/shop help` | Displays a list of available commands and general plugin help. |
+| `/shop open <shop> <player> [input]` | Opens the given shop for the specified player. |
+| `/shop close <player>` | Closes the shop GUI for the specified player. |
+| `/shop reload` | Reloads all Genesis files, including configs, shops, languages, and addons. |
+| `/shop read` | Prints the formatted data of the item in your hand to chat for use in shop item configs. |
+| `/shop simulate <player> <shop> <shopitem>` | Simulates a click on the specified shop item as if performed by the given player. |
 
 ---
 
 ## 📋 Aliases
 
+Genesis supports the following interchangeable base commands:
+
 - `/shop`
 - `/genesis`
 
-Both commands are functionally identical. Use whichever suits your server's command structure.
+You can use either prefix with any of the commands listed above.
