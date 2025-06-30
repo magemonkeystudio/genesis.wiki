@@ -27,18 +27,26 @@
 - [[config.yml]] – Global plugin settings
 - [[messages.yml]] – Message and language configuration
 - [[pagelayout.yml]] – GUI layout and pagination
+- [[BugFinder.yml]] – Debugging and issue detection
+- [[ItemDataStorage.yml]] – Item save/load behavior and format
 
 ### 🛍️ Shops
 - [[Creating Shops]] – How to make shops and menus
-- [[Commands.yml]] – Example shop: warps and commands
-- [[PointShop.yml]] – Example shop: currency exchange
-- [[GameShop.yml]], [[HugeShop.yml]], etc. – More examples
+- [[shops/Commands.yml]] – Example shop: warps and commands
+- [[shops/PointShop.yml]] – Example shop: currency exchange
+- [[shops/GameShop.yml]], [[shops/HugeShop.yml]], etc. – More examples
+- [[shops/]] – Overview of the `/shops` folder and structure
 
 ### 💰 Logic System
 - [[Reward Types]] – What players receive
 - [[Price Types]] – What players must pay
 - [[Conditions]] – Show/hide buttons based on logic
 - [[ItemData]] – Modify items with custom tags, flags, and meta
+
+### 🌐 Language
+- [[lang/en-us.yml]] – English language file
+- [[lang/es-es.yml]] – Spanish language file
+- [[lang/zh-cn.yml]] – Chinese language file
 
 ### 🧩 Developer Info
 - [[Genesis API]] – How to use the public API
