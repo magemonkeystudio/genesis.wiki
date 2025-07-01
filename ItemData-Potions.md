@@ -1,67 +1,56 @@
 # 🧪 ItemData — Potions
 
-Genesis supports both vanilla-style potions and custom potion effects. Potions work on `POTION`, `SPLASH_POTION`, `LINGERING_POTION`, `TIPPED_ARROW`, and `ARROW`.
+This page covers both **base potion types** and **custom potion effects** that can be applied using ItemData. These only apply to items that can hold potion data (e.g., potions, tipped arrows, splash potions).
 
 ---
 
-## 🔸 `potion:<type>#<extended>#<upgraded>`
+## 🔗 Reference Links
 
-Applies a standard Minecraft potion effect. This is similar to how the vanilla brewing system works.
+- **Base Potion Types**: [PotionType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)
+- **Potion Effect Types**: [PotionEffectType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
+
+---
+
+## 🧴 `potion:<type>#<extended>#<upgraded>`
+
+Applies a **base potion** effect. Only usable on valid potion containers.  
+Example:
 
 ```yaml
+- type:POTION
 - potion:SPEED#true#false
 ```
 
-- **`type`**: The potion type (e.g., `REGEN`, `STRENGTH`, `POISON`, `FIRE_RESISTANCE`)
-- **`extended`**: Set to `true` to increase duration
-- **`upgraded`**: Set to `true` to increase potency (level)
+- `SPEED` is the base potion effect.
+- `extended:true` makes it last longer.
+- `upgraded:true` increases its strength.
+- You can’t use both `extended:true` and `upgraded:true` at the same time for most effects.
 
-### Example: Speed Potion (Extended Duration)
+---
+
+## 🧬 `potioneffect:<type>#<amplifier>#<duration_seconds>`
+
+Applies a **custom potion effect** with any amplifier and duration.
 
 ```yaml
-  speed_potion:
-    MenuItem:
-      - type:POTION
-      - potion:SPEED#true#false
-      - name: '&bSpeed Potion'
-    RewardType: item
-    Reward:
-      - - type:POTION
-        - amount:1
-        - potion:SPEED#true#false
-    PriceType: nothing
-    InventoryLocation: 11
+- type:SPLASH_POTION
+- potioneffect:STRENGTH#1#600
+```
+
+This adds **Strength II** for **10 minutes** to the potion.  
+These effects stack with or override the base `potion:` type depending on the item and Minecraft version.
+
+You can chain multiple `potioneffect:` entries:
+
+```yaml
+- potioneffect:SPEED#0#60
+- potioneffect:INVISIBILITY#1#120
 ```
 
 ---
 
-## 🔹 `potioneffect:<type>#<amplifier>#<duration>`
+## 🧠 Notes
 
-Applies a custom potion effect to the item. Works on potion-compatible items.
-
-```yaml
-- potioneffect:STRENGTH#1#600
-```
-
-- **`type`**: Potion effect type
-- **`amplifier`**: 0 = level I, 1 = level II, etc.
-- **`duration`**: In seconds
-
-### Example: Strength II for 10 minutes
-
-```yaml
-  strength_potion:
-    MenuItem:
-      - type:SPLASH_POTION
-      - potioneffect:STRENGTH#1#600
-      - name: '&cStrength II Potion'
-    RewardType: item
-    Reward:
-      - - type:SPLASH_POTION
-        - amount:1
-        - potioneffect:STRENGTH#1#600
-    PriceType: nothing
-    InventoryLocation: 12
-```
-
-Genesis uses Bukkit’s `PotionMeta` and `CustomPotionEffect` support under the hood.
+- Invalid potion names or combinations will silently fail.
+- Use `/bs read` to analyze existing potions in-game and copy their ItemData.
+- Effects like `GLOWING`, `LEVITATION`, or `BAD_OMEN` are technically valid but may not behave as expected in all items.
