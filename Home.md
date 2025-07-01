@@ -61,12 +61,8 @@
 - [[messages.yml]] – Customize plugin messages
 - [[pagelayout.yml]] – Controls GUI layout, pagination, and shop size
 
-### 🛍️ Shops
+### 🛍️ Example Shops
 - [[Creating Shops]] – How to make shops and menus
-- [[shops/Commands.yml]] – Example shop: warps and commands
-- [[shops/PointShop.yml]] – Example shop: currency exchange
-- [[shops/GameShop.yml]], [[shops/HugeShop.yml]], etc. – More examples
-- [[shops/]] – Overview of the `/shops` folder and structure
 
 ### 💰 Logic System
 - [[Reward Types]] – What players receive
