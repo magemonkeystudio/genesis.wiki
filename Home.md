@@ -31,14 +31,8 @@
 - [⚙️ 0 | Plugin Configuration](https://github.com/magemonkeystudio/genesis/wiki/%E2%9A%99%EF%B8%8F-0-%7C-Plugin-Configuration) gives you a detailed explanation of the default configuration.
 - [⚙️ 1 | Shops & ShopItems](https://github.com/magemonkeystudio/genesis/wiki/%E2%9A%99%EF%B8%8F-1-%7C-Shops-&-ShopItems) explains the basics of shop configuration and customization
 - [⚙️ 2 | Conditions](https://github.com/magemonkeystudio/genesis/wiki/%E2%9A%99%EF%B8%8F-2-%7C-Conditions) allows you to make shop interactions depend on specific conditions
-- [⚙️ 3 | ItemMeta](https://github.com/magemonkeystudio/genesis/wiki/%E2%9A%99%EF%B8%8F-3-%7C-ItemMeta) will reveal high-level customization details on how to enhance your ingame experience with custom item meta
-- [🏪 Shop Examples](https://github.com/magemonkeystudio/genesis/wiki/%F0%9F%8F%AA-Shop-Examples) – How to make shops and menus
-
-### 💰 Logic System
-- [[Reward Types]] – What players receive
-- [[Price Types]] – What players must pay
-- [[Conditions]] – Show/hide buttons based on logic
-- [[ItemData]] – Modify items with custom tags, flags, and meta
+- [⚙️ 3 | ItemMeta](https://github.com/magemonkeystudio/genesis/wiki/%E2%9A%99%EF%B8%8F-3-%7C-ItemMeta) will reveal high-level customization details by configurting custom item meta
+- [🏪 Shop Examples](https://github.com/magemonkeystudio/genesis/wiki/%F0%9F%8F%AA-Shop-Examples) Shows a wide range of use cases that are ready to use!
 
 ### 🧩 Developer Info
 - [[Genesis API]] – How to use the public API
