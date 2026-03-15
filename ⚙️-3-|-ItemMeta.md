@@ -409,8 +409,8 @@ Adds armor trims to the material if it is an armor type
 
 **🔗 Reference Links**
 
-* **Base Potion Types**: [TrimPattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html)
-* **Potion Effect Types**: [TrimMaterial](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html)
+* **Trim Pattern Types**: [TrimPattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html)
+* **Trim Material Types**: [TrimMaterial](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimMaterial.html)
 
 ---
 
