@@ -196,7 +196,7 @@ or using the legacy numeric ID format:
 
 ---
 
-##### 🧙 Supported Enchantment Names (1.13+)
+**Supported Enchantment Names (1.13+)**
 
 Use standard Bukkit names, like:
 
