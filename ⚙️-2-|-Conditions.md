@@ -152,6 +152,18 @@ HasStone:
 > * `match:<material>` - Player has an item of that material.
 > * `dontmatch:<material>` - Player does not have an item of that material.
 
+### 🧙 `enchantmentlevel`
+Checks if the player's item in mainhand has the specific enchantment and level
+```yaml
+HasEnchantment:
+  Condition:
+    - type: enchantmentlevel
+    - EFFICIENCY:equals:9
+  ...
+```
+> **Supported Rules:**
+> * Supports `over`, `under/below`, `equals`, `between` operators
+
 ### 🕒 `time`
 Checks the current Minecraft world time (0-24000 ticks).
 ```yaml
@@ -280,6 +292,16 @@ PlaceholderMatch:
 ```
 > **Using Colons in Placeholders**
 > If your placeholder contains a colon (e.g., `%statistic:time_played%`), you must replace it with `[colon]` to prevent conflicts with the condition format. Example: `%statistic[colon]time_played%:over:10000`.
+
+### `placeholdercontains`
+Compares a placeholder that contains parts of the value that returns text.
+```yaml
+PlaceholderContains:
+  Condition:
+    - type:placeholdercontains
+    - '%item_in_hand%:contains:SWORD,AXE'   # passes if item name contains "sword" or "axe"
+    - '%player_name%:notcontains:bot'        # passes if player name does not contain "bot"
+```
 
 ---
 
