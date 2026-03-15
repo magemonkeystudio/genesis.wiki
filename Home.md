@@ -28,38 +28,7 @@
 - [[Placeholders]] – List of supported placeholders, including PlaceholderAPI and internal values
 
 ### ⚙️ Configuration (`config.yml`)
-- [[Language]]
-- [[ReloadAfterCreateShop]]
-- [[EnableSigns]]
-- [[MainShop]]
-- [[HideItemsPlayersDoNotHavePermissionsFor]]
-- [[CanPlayersSellItemsWithGreaterEnchants]]
-- [[EnableTransactionLog]]
-- [[SearchSubfoldersForShops]]
-- [[AllowUnsafeEnchantments]]
-- [[AllowSellingDamagedItems]]
-- [[CheckStackSize]]
-- [[InventoryFullDropItems]]
-- [[ClickDelay]]
-- [[ClickSpamKick]]
-- [[MaxLineLength]]
-- [[InputTimeout]]
-- [[MoneyDisplay]]
-- [[PointsDisplay]]
-- [[NumberDisplay]]
-- [[SellAllPlaceholderShowFinalReward]]
-- [[ExpUseLevels]]
-- [[AutoRefreshDelay]]
-- [[ServerPinging]]
-- [[BungeeCord]]
-- [[MultiplierGroups]]
-- [[PointsPlugin]]
-- [[Sound]]
-
-### 🗣️ Language & Display
-- [[Language]] – Hub for all language files (`/lang/`)
-- [[messages.yml]] – Customize plugin messages
-- [[pagelayout.yml]] – Controls GUI layout, pagination, and shop size
+Visit [Plugin Configuration](https://github.com/magemonkeystudio/genesis/wiki/%5BConfiguration%5D-0.-Plugin-Configuration) for a detailed explanation of the default configuration.
 
 ### 🛍️ Example Shops
 - [[Creating Shops]] – How to make shops and menus
