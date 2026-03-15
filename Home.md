@@ -30,8 +30,7 @@
 ### ⚙️ Configuration (`config.yml`)
 - Visit [Plugin Configuration](https://github.com/magemonkeystudio/genesis/wiki/%5BConfiguration%5D-0.-Plugin-Configuration) for a detailed explanation of the default configuration.
 
-### 🛍️ Example Shops
-- [[Creating Shops]] – How to make shops and menus
+- [🏪 Shop Examples](https://github.com/magemonkeystudio/genesis/wiki/%F0%9F%8F%AA-Shop-Examples) – How to make shops and menus
 
 ### 💰 Logic System
 - [[Reward Types]] – What players receive
