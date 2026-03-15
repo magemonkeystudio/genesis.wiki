@@ -279,7 +279,7 @@ You can chain multiple `potioneffect:` entries:
 
 All skulls must start with this type.
 
-##### Optionally on 1.12 and lower:
+**Optionally on 1.12 and lower:**
 
 ```yaml
 - durability:3
