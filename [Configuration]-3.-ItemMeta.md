@@ -8,22 +8,22 @@ Each time you are using a `MenuItem`, `PriceType: ITEM` or `RewardType: ITEM`, t
 
 ### Meta-Types
 First of all, here's the full list of available configuration options:
-| Meta Type             | Description                                  | Page                                  |
+| Meta Type             | Description                                  | Reference                                  |
 |-----------------------|----------------------------------------------|----------------------------------------|
-| `type`                | The material of the item                     | [Basic Attributes](ItemData-Basic)     |
-| `amount`, `durability`, `custommodeldata` | Core stats                     | [Basic Attributes](ItemData-Basic)     |
-| `name`, `lore`        | Display name and lore                        | [Display Attributes](ItemData-Display) |
-| `enchantment`         | Add enchantments                             | [Enchantments](ItemData-Enchantments)  |
-| `color`               | RGB color for dyeables                       | [Colors](ItemData-Colors)              |
-| `potion`, `potioneffect` | Vanilla and custom potion effects        | [Potions](ItemData-Potions)            |
-| `playerhead`          | Player skulls (head by player name)          | [Skulls](ItemData-Skulls)              |
-| `customskull`         | Base64 texture-based skulls                  | [Skulls](ItemData-Skulls)              |
-| `mobspawner`          | Spawner preset                               | [Special Items](ItemData-Special)      |
-| `monsteregg`          | Monster egg preset                           | [Special Items](ItemData-Special)      |
-| `hideflags`           | Hide enchantments/attributes                 | [Flags](ItemData-Flags)                |
-| `unbreakable`         | Makes item unbreakable                       | [Flags](ItemData-Flags)                |
-| `book`, `bookpage`    | Written book title and content               | [Books](ItemData-Books)                |
-| `armortrim`           | Armor-Trims for armor-design                 | [ArmorTrims](ItemData-ArmorTrims)     |
+| `type`                | The material of the item                     | [ref](#-type)     |
+| `amount`, `durability`, `custommodeldata` | Core stats               | [ref](#-amount)     |
+| `name`, `lore`        | Display name and lore                        | [ref](#️-name) |
+| `enchantment`         | Add enchantments                             | [ref](#-enchantmentenchantlevel)  |
+| `color`               | RGB color for dyeables                       | [ref](#-colorredgreenblue)              |
+| `potion`, `potioneffect` | Vanilla and custom potion effects         | [ref](#-potiontypeextendedupgraded)            |
+| `playerhead`          | Player skulls (head by player name)          | [ref](#-playerheadplayername)              |
+| `customskull`         | Base64 texture-based skulls                  | [ref](#️-customskullbase64texturestring)              |
+| `mobspawner`          | Spawner preset                               | [ref](#-mobspawnermob)      |
+| `monsteregg`          | Monster egg preset                           | [ref](#-monstereggmob)      |
+| `hideflags`           | Hide enchantments/attributes                 | [ref](#-hideflags)                |
+| `unbreakable`         | Makes item unbreakable                       | [ref](#-unbreakable)                |
+| `book`, `bookpage`    | Written book title and content               | [ref](#-bookpagepagetext)                |
+| `armortrim`           | Armor-Trims for armor-design                 | [ref](#-armortrimpatternmaterial)     |
 ---
 
 #### 🪨 `type`
