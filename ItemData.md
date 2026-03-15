@@ -51,7 +51,7 @@ Each attribute is documented in full detail with examples:
 | `hideflags`           | Hide enchantments/attributes                 | [Flags](ItemData-Flags)                |
 | `unbreakable`         | Makes item unbreakable                       | [Flags](ItemData-Flags)                |
 | `book`, `bookpage`    | Written book title and content               | [Books](ItemData-Books)                |
-
+| `armortrim`           | Armor-Trims for armor-design                 | [ArmorTrims] (ItemData-ArmorTrims)     |
 ---
 
 📌 Be sure to check each subpage for:
