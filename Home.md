@@ -28,7 +28,7 @@
 - [[Placeholders]] – List of supported placeholders, including PlaceholderAPI and internal values
 
 ### ⚙️ Configuration (`config.yml`)
-Visit [Plugin Configuration](https://github.com/magemonkeystudio/genesis/wiki/%5BConfiguration%5D-0.-Plugin-Configuration) for a detailed explanation of the default configuration.
+- Visit [Plugin Configuration](https://github.com/magemonkeystudio/genesis/wiki/%5BConfiguration%5D-0.-Plugin-Configuration) for a detailed explanation of the default configuration.
 
 ### 🛍️ Example Shops
 - [[Creating Shops]] – How to make shops and menus
