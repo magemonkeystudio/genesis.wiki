@@ -14,25 +14,26 @@ First of all, here's the full list of available configuration options:
 | `amount`          | Core item amount                             | [ref](#-amount) |
 | `durability`      | Legacy durability / data value               | [ref](#-durability) |
 | `custommodeldata` | Custom model data for resource packs         | [ref](#-custommodeldata) |
-| `name`            | Display name                                 | [ref](#️-name) |
+| `name`            | Display name                                 | [ref](#-name) |
 | `lore`            | Display lore / description                   | [ref](#-lore) |
-| `enchantment`     | Add enchantments                             | [ref](#-enchantmentenchantlevel) |
-| `color`           | RGB color for dyeables                       | [ref](#-colorredgreenblue) |
-| `potion`          | Vanilla base potion settings                 | [ref](#-potiontypeextendedupgraded) |
-| `potioneffect`    | Custom potion effects                        | [ref](#-potioneffecttypeamplifierduration_seconds) |
-| `playerhead`      | Player skulls (head by player name)          | [ref](#-playerheadplayername) |
-| `customskull`     | Base64 texture-based skulls                  | [ref](#️-customskullbase64texturestring) |
-| `mobspawner`      | Spawner preset                               | [ref](#-mobspawnermob) |
-| `monsteregg`      | Monster egg preset                           | [ref](#-monstereggmob) |
+| `enchantment`     | Add enchantments                             | [ref](#-enchantment) |
+| `color`           | RGB color for dyeables                       | [ref](#-color) |
+| `potion`          | Vanilla base potion settings                 | [ref](#-potion) |
+| `potioneffect`    | Custom potion effects                        | [ref](#-potioneffect) |
+| `playerhead`      | Player skulls (head by player name)          | [ref](#-playerhead) |
+| `customskull`     | Base64 texture-based skulls                  | [ref](#-customskull) |
+| `mobspawner`      | Spawner preset                               | [ref](#-mobspawner) |
+| `monsteregg`      | Monster egg preset                           | [ref](#-monsteregg) |
 | `hideflags`       | Hide enchantments/attributes                 | [ref](#-hideflags) |
 | `unbreakable`     | Makes item unbreakable                       | [ref](#-unbreakable) |
-| `book`            | Written book title and author                | [ref](#-booktitleauthor) |
-| `bookpage`        | Written book page content                    | [ref](#-bookpagepagetext) |
-| `armortrim`       | Armor-Trims for armor-design                 | [ref](#-armortrimpatternmaterial) |
+| `book`            | Written book title and author                | [ref](#-book) |
+| `bookpage`        | Written book page content                    | [ref](#-bookpage) |
+| `armortrim`       | Armor-Trims for armor-design                 | [ref](#-armortrim) |
 
 ---
 
 #### 🪨 `type`
+**Syntax**: `type:<material>`
 
 Defines the **material** of the item.
 
@@ -50,6 +51,8 @@ Defines the **material** of the item.
 
 #### 🔢 `amount`
 
+**Syntax**: `amount:<number>`
+
 Sets how many items to give or take.
 
 ```yaml
@@ -64,6 +67,8 @@ Sets how many items to give or take.
 ---
 
 #### 💥 `durability`
+
+**Syntax**: `durability:<number>`
 
 Has **dual purposes** depending on item type:
 
@@ -83,6 +88,8 @@ Has **dual purposes** depending on item type:
 
 #### 🎨 `custommodeldata`
 
+**Syntax**: `custommodeldata:<number>`
+
 Adds a **Custom Model Data** integer tag used by resource packs to swap textures.
 
 ```yaml
@@ -97,6 +104,8 @@ Adds a **Custom Model Data** integer tag used by resource packs to swap textures
 ---
 
 #### 🏷️ `name`
+
+**Syntax**: `name:<text>`
 
 Sets the **display name** of the item.
 
@@ -113,6 +122,8 @@ Sets the **display name** of the item.
 ---
 
 #### 📜 `lore`
+
+**Syntax**: `lore:<text>` or `lore1:<text>`, `lore2:<text>`, ...
 
 Defines the item’s **lore** (description). You can write this in several formats:
 
@@ -147,6 +158,8 @@ Defines the item’s **lore** (description). You can write this in several forma
 
 #### 🚫 `hideflags`
 
+**Syntax**: `hideflags:<flag>` or `hideflags:<flag>#<flag>`
+
 Hides item attributes from tooltips (e.g., enchantments, unbreakable tag).
 
 ```yaml
@@ -170,6 +183,8 @@ Supported flags (same as Bukkit enum `ItemFlag`):
 
 #### 🧱 `unbreakable`
 
+**Syntax**: `unbreakable:true|false`
+
 Makes the item **unbreakable** (no durability loss).
 
 ```yaml
@@ -183,7 +198,9 @@ Makes the item **unbreakable** (no durability loss).
 
 ---
 
-#### 🔮 `enchantment:<enchant>#<level>`
+#### 🔮 `enchantment`
+
+**Syntax**: `enchantment:<enchant>#<level>`
 
 Adds an enchantment at the specified level.
 
@@ -222,7 +239,9 @@ Use standard Bukkit names, like:
 
 ---
 
-#### 🔹 `color:<red>#<green>#<blue>`
+#### 🔹 `color`
+
+**Syntax**: `color:<red>#<green>#<blue>`
 
 Defines a custom RGB color for items like leather armor, potions, and banners.
 
@@ -240,7 +259,9 @@ Use an [RGB color picker](https://www.rapidtables.com/web/color/RGB_Color.html) 
 
 ---
 
-#### 🧴 `potion:<type>#<extended>#<upgraded>`
+#### 🧴 `potion`
+
+**Syntax**: `potion:<type>#<extended>#<upgraded>`
 
 Applies a **base potion** effect. Only usable on valid potion containers.
 Example:
@@ -257,7 +278,9 @@ Example:
 
 ---
 
-#### 🧬 `potioneffect:<type>#<amplifier>#<duration_seconds>`
+#### 🧬 `potioneffect`
+
+**Syntax**: `potioneffect:<type>#<amplifier>#<duration_seconds>`
 
 Applies a **custom potion effect** with any amplifier and duration.
 
@@ -283,19 +306,9 @@ You can chain multiple `potioneffect:` entries:
 
 ---
 
-#### 🔹 `type:PLAYER_HEAD`
+#### 🧍 `playerhead`
 
-All skulls must start with this type.
-
-**Optionally on 1.12 and lower:**
-
-```yaml
-- durability:3
-```
-
----
-
-#### 🧍 `playerhead:<playername>`
+**Syntax**: `playerhead:<playername>`
 
 Displays the head of a real Minecraft player. Texture will update if the player changes skins.
 
@@ -305,7 +318,9 @@ Displays the head of a real Minecraft player. Texture will update if the player 
 
 ---
 
-#### 🖼️ `customskull:<Base64TextureString>`
+#### 🖼️ `customskull`
+
+**Syntax**: `customskull:<Base64TextureString>`
 
 Applies a static texture from Mojang's skin servers via a Base64-encoded texture URL. The texture remains fixed regardless of player changes.
 
@@ -319,7 +334,9 @@ Applies a static texture from Mojang's skin servers via a Base64-encoded texture
 
 ---
 
-#### 🧪 `mobspawner:<mob>`
+#### 🧪 `mobspawner`
+
+**Syntax**: `mobspawner:<mob>`
 
 Creates a mob spawner. Requires **SilkSpawners** or **EpicSpawners**.
 
@@ -332,7 +349,9 @@ Creates a mob spawner. Requires **SilkSpawners** or **EpicSpawners**.
 
 ---
 
-#### 🥚 `monsteregg:<mob>`
+#### 🥚 `monsteregg`
+
+**Syntax**: `monsteregg:<mob>`
 
 Gives a spawn egg for a specific mob.
 
@@ -345,7 +364,9 @@ Some versions may use `SPAWN_EGG` instead. Older builds require `durability:<mob
 
 ---
 
-#### 📕 `book:<title>#<author>`
+#### 📕 `book`
+
+**Syntax**: `book:<title>#<author>`
 
 Sets the book's display title and author.
 
@@ -358,7 +379,9 @@ Supports color codes and symbols.
 
 ---
 
-#### 📄 `bookpage:<page>#<text>`
+#### 📄 `bookpage`
+
+**Syntax**: `bookpage:<page>#<text>`
 
 Adds content to a specific page. Each entry creates a new line.
 
@@ -373,7 +396,9 @@ You can repeat `bookpage:<page>#<text>` multiple times to format multi-line cont
 
 ---
 
-#### 📜 `armortrim:<pattern>#<material>`
+#### 📜 `armortrim`
+
+**Syntax**: `armortrim:<pattern>#<material>`
 
 Adds armor trims to the material if it is an armor type
 
@@ -396,12 +421,3 @@ If you dont know about a specific item meta of your items ingame, you can use th
 ### Complex Item Examples
 
 W.I.P
-
-```
-
-There are still two small reference-anchor issues caused by markdown emoji headings:
-1. `name` and `customskull` anchors can differ depending on the renderer.
-2. `book` and `armortrim` link targets may vary slightly across GitHub/docs engines.
-
-A more robust version is to replace the heading links with explicit HTML anchors.
-```
