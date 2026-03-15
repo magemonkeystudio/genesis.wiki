@@ -108,13 +108,13 @@ Sets the **display name** of the item.
 
 Defines the item’s **lore** (description). You can write this in several formats:
 
-##### Option A: Inline string (classic)
+**Option A: Inline string (classic)**
 
 ```yaml
 - lore: '&7First line#&aSecond line#&eThird line'
 ```
 
-##### Option B: Multiple `lore:` entries
+**Option B: Multiple `lore:` entries**
 
 ```yaml
 - lore: '&7First line'
@@ -122,7 +122,7 @@ Defines the item’s **lore** (description). You can write this in several forma
 - lore: '&eThird line'
 ```
 
-##### Option C: Numbered lines (`lore1`, `lore2`, etc.)
+**Option C: Numbered lines (`lore1`, `lore2`, etc.)**
 
 ```yaml
 - lore1: '&7First line'
@@ -268,7 +268,7 @@ You can chain multiple `potioneffect:` entries:
 - potioneffect:INVISIBILITY#1#120
 ```
 
-##### 🔗 Reference Links
+**🔗 Reference Links**
 
 - **Base Potion Types**: [PotionType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)
 - **Potion Effect Types**: [PotionEffectType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
@@ -374,7 +374,7 @@ Adds armor trims to the material if it is an armor type
 - armortrim:flow#redstone
 ```
 
-##### 🔗 Reference Links
+**🔗 Reference Links**
 
 - **Base Potion Types**: [TrimPattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html)
 - **Potion Effect Types**: [TrimMaterial](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html)
