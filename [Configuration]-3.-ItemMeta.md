@@ -8,22 +8,28 @@ Each time you are using a `MenuItem`, `PriceType: ITEM` or `RewardType: ITEM`, t
 
 ### Meta-Types
 First of all, here's the full list of available configuration options:
-| Meta Type             | Description                                  | Reference                                  |
-|-----------------------|----------------------------------------------|----------------------------------------|
-| `type`                | The material of the item                     | [ref](#-type)     |
-| `amount`, `durability`, `custommodeldata` | Core stats               | [ref](#-amount)     |
-| `name`, `lore`        | Display name and lore                        | [ref](#️-name) |
-| `enchantment`         | Add enchantments                             | [ref](#-enchantmentenchantlevel)  |
-| `color`               | RGB color for dyeables                       | [ref](#-colorredgreenblue)              |
-| `potion`, `potioneffect` | Vanilla and custom potion effects         | [ref](#-potiontypeextendedupgraded)            |
-| `playerhead`          | Player skulls (head by player name)          | [ref](#-playerheadplayername)              |
-| `customskull`         | Base64 texture-based skulls                  | [ref](#️-customskullbase64texturestring)              |
-| `mobspawner`          | Spawner preset                               | [ref](#-mobspawnermob)      |
-| `monsteregg`          | Monster egg preset                           | [ref](#-monstereggmob)      |
-| `hideflags`           | Hide enchantments/attributes                 | [ref](#-hideflags)                |
-| `unbreakable`         | Makes item unbreakable                       | [ref](#-unbreakable)                |
-| `book`, `bookpage`    | Written book title and content               | [ref](#-bookpagepagetext)                |
-| `armortrim`           | Armor-Trims for armor-design                 | [ref](#-armortrimpatternmaterial)     |
+| Meta Type         | Description                                  | Reference |
+|-------------------|----------------------------------------------|-----------|
+| `type`            | The material of the item                     | [ref](#-type) |
+| `amount`          | Core item amount                             | [ref](#-amount) |
+| `durability`      | Legacy durability / data value               | [ref](#-durability) |
+| `custommodeldata` | Custom model data for resource packs         | [ref](#-custommodeldata) |
+| `name`            | Display name                                 | [ref](#️-name) |
+| `lore`            | Display lore / description                   | [ref](#-lore) |
+| `enchantment`     | Add enchantments                             | [ref](#-enchantmentenchantlevel) |
+| `color`           | RGB color for dyeables                       | [ref](#-colorredgreenblue) |
+| `potion`          | Vanilla base potion settings                 | [ref](#-potiontypeextendedupgraded) |
+| `potioneffect`    | Custom potion effects                        | [ref](#-potioneffecttypeamplifierduration_seconds) |
+| `playerhead`      | Player skulls (head by player name)          | [ref](#-playerheadplayername) |
+| `customskull`     | Base64 texture-based skulls                  | [ref](#️-customskullbase64texturestring) |
+| `mobspawner`      | Spawner preset                               | [ref](#-mobspawnermob) |
+| `monsteregg`      | Monster egg preset                           | [ref](#-monstereggmob) |
+| `hideflags`       | Hide enchantments/attributes                 | [ref](#-hideflags) |
+| `unbreakable`     | Makes item unbreakable                       | [ref](#-unbreakable) |
+| `book`            | Written book title and author                | [ref](#-booktitleauthor) |
+| `bookpage`        | Written book page content                    | [ref](#-bookpagepagetext) |
+| `armortrim`       | Armor-Trims for armor-design                 | [ref](#-armortrimpatternmaterial) |
+
 ---
 
 #### 🪨 `type`
@@ -32,11 +38,11 @@ Defines the **material** of the item.
 
 ```yaml
 - type:DIAMOND
-```
+````
 
-- Supports full material names (`STONE`, `DIAMOND_SWORD`) — use uppercase with underscores.
-- Older numeric IDs like `type:1` (stone) are **deprecated**.
-- Genesis parses this via `Material.valueOf()`, and logs errors if invalid.
+* Supports full material names (`STONE`, `DIAMOND_SWORD`) — use uppercase with underscores.
+* Older numeric IDs like `type:1` (stone) are **deprecated**.
+* Genesis parses this via `Material.valueOf()`, and logs errors if invalid.
 
 ✅ **Required**.
 
@@ -50,8 +56,8 @@ Sets how many items to give or take.
 - amount:64
 ```
 
-- Must be a positive integer.
-- Interpreted via `ItemDataParser`, default is `1`.
+* Must be a positive integer.
+* Interpreted via `ItemDataParser`, default is `1`.
 
 ✅ **Required for most items**.
 
@@ -68,8 +74,8 @@ Has **dual purposes** depending on item type:
 - durability:5
 ```
 
-- Still supported in modern Genesis for backward compatibility.
-- Replaced by other APIs for modern versions.
+* Still supported in modern Genesis for backward compatibility.
+* Replaced by other APIs for modern versions.
 
 🛈 Optional — mainly used for legacy compatibility or color variants.
 
@@ -83,10 +89,12 @@ Adds a **Custom Model Data** integer tag used by resource packs to swap textures
 - custommodeldata:101
 ```
 
-- Supported on Minecraft 1.14+ items with a custom resource pack.
-- Recognized in Genesis via `ItemBuilder.setCustomModelData(...)`.
+* Supported on Minecraft 1.14+ items with a custom resource pack.
+* Recognized in Genesis via `ItemBuilder.setCustomModelData(...)`.
 
 🛈 Optional — ignored if server/resource pack doesn't use it.
+
+---
 
 #### 🏷️ `name`
 
@@ -96,9 +104,9 @@ Sets the **display name** of the item.
 - name: '&b&lEpic Sword'
 ```
 
-- Supports all standard Minecraft color codes (e.g., `&a`, `&l`, `&7`, etc.).
-- Placeholders like `%player%` and `%price%` are supported.
-- Empty names are allowed using a color code workaround (e.g., `name:&r`).
+* Supports all standard Minecraft color codes (e.g., `&a`, `&l`, `&7`, etc.).
+* Placeholders like `%player%` and `%price%` are supported.
+* Empty names are allowed using a color code workaround (e.g., `name:&r`).
 
 🛈 Optional — defaults to the item's material name if omitted.
 
@@ -130,8 +138,8 @@ Defines the item’s **lore** (description). You can write this in several forma
 - lore3: '&eThird line'
 ```
 
-- Lines split with `#` will appear as separate lines in the GUI.
-- Genesis parses and merges all formats into a single lore list internally.
+* Lines split with `#` will appear as separate lines in the GUI.
+* Genesis parses and merges all formats into a single lore list internally.
 
 🛈 Optional — highly recommended for descriptive items.
 
@@ -148,13 +156,13 @@ Hides item attributes from tooltips (e.g., enchantments, unbreakable tag).
 
 Supported flags (same as Bukkit enum `ItemFlag`):
 
-- `HIDE_ATTRIBUTES`
-- `HIDE_ENCHANTS`
-- `HIDE_UNBREAKABLE`
-- `HIDE_DESTROYS`
-- `HIDE_PLACED_ON`
-- `HIDE_POTION_EFFECTS`
-- `all` — hides everything
+* `HIDE_ATTRIBUTES`
+* `HIDE_ENCHANTS`
+* `HIDE_UNBREAKABLE`
+* `HIDE_DESTROYS`
+* `HIDE_PLACED_ON`
+* `HIDE_POTION_EFFECTS`
+* `all` — hides everything
 
 🛈 Optional — prevents visual clutter.
 
@@ -168,8 +176,8 @@ Makes the item **unbreakable** (no durability loss).
 - unbreakable:true
 ```
 
-- Available only on Spigot-based servers (requires `ItemMeta.setUnbreakable(true)`).
-- Works on tools, armor, and weapons.
+* Available only on Spigot-based servers (requires `ItemMeta.setUnbreakable(true)`).
+* Works on tools, armor, and weapons.
 
 🛈 Optional — especially useful for decorative or infinite-use items.
 
@@ -189,10 +197,10 @@ or using the legacy numeric ID format:
 - enchantment:16#5
 ```
 
-- Both the enchantment name and level are case-insensitive.
-- You can add multiple `enchantment:` lines for multiple enchants.
-- Genesis supports names via `Enchantment.getByName(...)` and by ID for legacy versions.
-- Invalid entries are caught and logged to `BugFinder.yml`.
+* Both the enchantment name and level are case-insensitive.
+* You can add multiple `enchantment:` lines for multiple enchants.
+* Genesis supports names via `Enchantment.getByName(...)` and by ID for legacy versions.
+* Invalid entries are caught and logged to `BugFinder.yml`.
 
 ---
 
@@ -200,15 +208,15 @@ or using the legacy numeric ID format:
 
 Use standard Bukkit names, like:
 
-| Name               | Description               |
-|--------------------|---------------------------|
-| SHARPNESS          | Extra melee damage        |
-| EFFICIENCY         | Faster block breaking     |
-| UNBREAKING         | Chance to not use durability |
-| FORTUNE            | More drops                |
-| LOOTING            | Better mob drops          |
-| MENDING            | Repair with XP            |
-| PROTECTION         | General damage reduction  |
+| Name       | Description                  |
+| ---------- | ---------------------------- |
+| SHARPNESS  | Extra melee damage           |
+| EFFICIENCY | Faster block breaking        |
+| UNBREAKING | Chance to not use durability |
+| FORTUNE    | More drops                   |
+| LOOTING    | Better mob drops             |
+| MENDING    | Repair with XP               |
+| PROTECTION | General damage reduction     |
 
 📌 See [Spigot Enchantment list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html) for all supported names.
 
@@ -224,9 +232,9 @@ Defines a custom RGB color for items like leather armor, potions, and banners.
 
 This example creates a bright pink color.
 
-- Each value ranges from `0` to `255`.
-- Works on items using Bukkit’s `LeatherArmorMeta`, `PotionMeta`, and some banners.
-- Genesis supports this via the `ColorParser` in `ItemDataReader`.
+* Each value ranges from `0` to `255`.
+* Works on items using Bukkit’s `LeatherArmorMeta`, `PotionMeta`, and some banners.
+* Genesis supports this via the `ColorParser` in `ItemDataReader`.
 
 Use an [RGB color picker](https://www.rapidtables.com/web/color/RGB_Color.html) to find your desired values.
 
@@ -234,7 +242,7 @@ Use an [RGB color picker](https://www.rapidtables.com/web/color/RGB_Color.html) 
 
 #### 🧴 `potion:<type>#<extended>#<upgraded>`
 
-Applies a **base potion** effect. Only usable on valid potion containers.  
+Applies a **base potion** effect. Only usable on valid potion containers.
 Example:
 
 ```yaml
@@ -242,10 +250,10 @@ Example:
 - potion:SPEED#true#false
 ```
 
-- `SPEED` is the base potion effect.
-- `extended:true` makes it last longer.
-- `upgraded:true` increases its strength.
-- You can’t use both `extended:true` and `upgraded:true` at the same time for most effects.
+* `SPEED` is the base potion effect.
+* `extended:true` makes it last longer.
+* `upgraded:true` increases its strength.
+* You can’t use both `extended:true` and `upgraded:true` at the same time for most effects.
 
 ---
 
@@ -258,7 +266,7 @@ Applies a **custom potion effect** with any amplifier and duration.
 - potioneffect:STRENGTH#1#600
 ```
 
-This adds **Strength II** for **10 minutes** to the potion.  
+This adds **Strength II** for **10 minutes** to the potion.
 These effects stack with or override the base `potion:` type depending on the item and Minecraft version.
 
 You can chain multiple `potioneffect:` entries:
@@ -270,8 +278,8 @@ You can chain multiple `potioneffect:` entries:
 
 **🔗 Reference Links**
 
-- **Base Potion Types**: [PotionType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)
-- **Potion Effect Types**: [PotionEffectType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
+* **Base Potion Types**: [PotionType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)
+* **Potion Effect Types**: [PotionEffectType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
 
 ---
 
@@ -305,9 +313,9 @@ Applies a static texture from Mojang's skin servers via a Base64-encoded texture
 - customskull:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6...
 ```
 
-- Never truncate this string.
-- You can get them at [minecraft-heads.com/custom/heads](https://minecraft-heads.com/custom/heads)
-- Or by using `/bs read` on an existing skull
+* Never truncate this string.
+* You can get them at [minecraft-heads.com/custom/heads](https://minecraft-heads.com/custom/heads)
+* Or by using `/bs read` on an existing skull
 
 ---
 
@@ -320,7 +328,7 @@ Creates a mob spawner. Requires **SilkSpawners** or **EpicSpawners**.
 - mobspawner:ZOMBIE
 ```
 
-- For **EpicSpawners**, use your internal spawner ID.
+* For **EpicSpawners**, use your internal spawner ID.
 
 ---
 
@@ -376,14 +384,24 @@ Adds armor trims to the material if it is an armor type
 
 **🔗 Reference Links**
 
-- **Base Potion Types**: [TrimPattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html)
-- **Potion Effect Types**: [TrimMaterial](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html)
+* **Base Potion Types**: [TrimPattern](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html)
+* **Potion Effect Types**: [TrimMaterial](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/trim/TrimPattern.html)
 
 ---
 
 ### ItemMeta-Reader
+
 If you dont know about a specific item meta of your items ingame, you can use the `/genesis read` command while holding that item in you main hand. The data will then be stored under `plugins/Genesis/ItemDataStorage.yml`, allowing you to copy it out for your shop configuration.
 
-
 ### Complex Item Examples
+
 W.I.P
+
+```
+
+There are still two small reference-anchor issues caused by markdown emoji headings:
+1. `name` and `customskull` anchors can differ depending on the renderer.
+2. `book` and `armortrim` link targets may vary slightly across GitHub/docs engines.
+
+A more robust version is to replace the heading links with explicit HTML anchors.
+```
