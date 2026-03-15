@@ -71,6 +71,7 @@ Here is a summary and detailed reference for all available condition types.
 | `permission` | Player has a permission node |
 | `group` | Player belongs to a permission group |
 | `item`, `handitem` | Inventory/hand contains item(s) |
+| `enchantmentlevel` | Inventory/hand contains item(s) enchantment on specific level |
 | `time` | Minecraft world time (ticks) |
 | `realyear`, `realmonth`, etc. | Real-world time values |
 | `weather` | Current world weather (clear/storm) |
@@ -80,6 +81,7 @@ Here is a summary and detailed reference for all available condition types.
 | `serverpinging` | Server online status or player count |
 | `placeholdernumber` | Compare numeric value of a placeholder |
 | `placeholdermatch` | Match string value from a placeholder |
+| `placeholdercontains` | Contains a part of the value from a placeholder |
 
 ### 💰 `money` / `points`
 Checks the player's currency balance.
