@@ -179,6 +179,9 @@ Supported flags (same as Bukkit enum `ItemFlag`):
 
 🛈 Optional — prevents visual clutter.
 
+**🔗 Reference Links**
+- [ItemFlags](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html)
+
 ---
 
 #### 🧱 `unbreakable`
