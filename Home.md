@@ -28,7 +28,7 @@
 - [[Placeholders]] – List of supported placeholders, including PlaceholderAPI and internal values
 
 ### ⚙️ Configuration
-- Visit [⚙️ 0 | Plugin Configuration](https://github.com/magemonkeystudio/genesis/wiki/%5BConfiguration%5D-0.-Plugin-Configuration) for a detailed explanation of the default configuration.
+- [⚙️ 0 | Plugin Configuration](https://github.com/magemonkeystudio/genesis/wiki/%E2%9A%99%EF%B8%8F-0-%7C-Plugin-Configuration) gives you a detailed explanation of the default configuration.
 - [🏪 Shop Examples](https://github.com/magemonkeystudio/genesis/wiki/%F0%9F%8F%AA-Shop-Examples) – How to make shops and menus
 
 ### 💰 Logic System
