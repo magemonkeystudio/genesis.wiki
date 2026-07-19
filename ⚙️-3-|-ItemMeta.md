@@ -47,6 +47,32 @@ Defines the **material** of the item.
 
 ✅ **Required**.
 
+##### 🧩 Addon items
+
+Instead of a vanilla material, `type` also accepts an item from a supported addon plugin using the syntax:
+
+```
+type:<plugin>/<id>
+```
+
+```yaml
+- type:itemsadder/mypack:ruby_sword
+- type:mythicmobs/EpicSword
+- type:magiccosmetics/wings_dragon
+- type:divinity/my_divinity_item
+```
+
+Supported `<plugin>` values, and what `<id>` should be:
+
+| Plugin | `<id>` format | Example |
+|--------|---------------|---------|
+| `itemsadder` | The ItemsAdder `namespace:item_id` | `type:itemsadder/mypack:ruby_sword` |
+| `mythicmobs` | The MythicMobs item's internal ID | `type:mythicmobs/EpicSword` |
+| `magiccosmetics` | The MagicCosmetics item ID | `type:magiccosmetics/wings_dragon` |
+| `divinity` (alias `prorpgitems`) | The Divinity item ID | `type:divinity/my_divinity_item` |
+
+If the addon plugin isn't installed, the item can't be found, or `<plugin>` isn't one of the values above, Genesis logs a warning in `BugFinder.yml` and leaves the item unchanged.
+
 ---
 
 #### 🔢 `amount`
